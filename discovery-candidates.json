@@ -1,59 +1,166 @@
 {
- "generated": "2026-12-04T00:00:00.000Z",
- "method": "Reviewed from agency news pages because direct feed requests from the build environment failed; candidate records are for editorial review only.",
+ "generated": "2026-12-04T21:36:24.559Z",
  "items": [
   {
    "source": "NASA Science",
    "topic": "Space",
-   "title": "NASA Scientists Find Clues to Ancient Ice Beyond Neptune",
-   "url": "https://science.nasa.gov/blogs/science-news/",
-   "summary": "A NASA study of space dust traced to the Kuiper Belt found evidence for an ancient reservoir of ice enriched in heavier oxygen isotopes, offering clues about material movement in the early solar system.",
-   "date": "2026-11-18",
+   "title": "Artemis III Crew Inspects Orion",
+   "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+   "summary": "NASA/Kim Shiflett In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel.",
+   "date": "Fri, 04 Dec 2026 17:19:39 +0000",
    "status": "candidate"
   },
   {
    "source": "NASA Science",
    "topic": "Space",
-   "title": "NASA-Funded Study Finds Signs of Earth’s Oxygen History in Proteins",
-   "url": "https://science.nasa.gov/blogs/science-news/",
-   "summary": "Researchers report that changes in Earth’s atmosphere over billions of years may be recorded in proteins found in organisms alive today.",
-   "date": "2026-12-02",
+   "title": "AI/ML STIG Lecture Series, 7 Dec 2026",
+   "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/ai-ml-stig-lecture-series-7-dec-2026/",
+   "summary": "Cosmic Origins&hellip;Cosmic Origins CommunityAI/ML STIG Lecture Series, 7&#8230;AboutCommunityExecutive CommitteeScience GroupsConferencesCosmic PathfindersEarly Career WorkshopsOpportunitiesMissionsStudiesNews & EventsResources AI/ML STIG Lecture Series Artificial Intelligence & Machine Learning Science and Technology Interest Group AI/ML STIG about AI/ML…",
+   "date": "Fri, 04 Dec 2026 17:16:16 +0000",
    "status": "candidate"
   },
   {
    "source": "NASA Science",
    "topic": "Space",
-   "title": "Tiny Worlds Discovered by Hubble and Webb",
-   "url": "https://science.nasa.gov/svs/tiny-worlds-discovered-by-hubble-and-webb/",
-   "summary": "Combining Hubble and Webb observations, astronomers found previously unknown trans-Neptunian objects that preserve clues about the early solar system.",
-   "date": "2026-09-08",
+   "title": "IR STIG Seminar, 8 Dec 2026",
+   "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/ir-stig-seminar-8-dec-2026/",
+   "summary": "Cosmic Origins&hellip;Cosmic Origins CommunityIR STIG Seminar, 8&#8230;AboutCommunityExecutive CommitteeScience GroupsConferencesCosmic PathfindersEarly Career WorkshopsOpportunitiesMissionsStudiesNews & EventsResources IR STIG Seminar Infrared Science and Technology Interest Group IR STIG about IR STIG Seminar Location Virtual Dates 8 December 202612:00pm…",
+   "date": "Fri, 04 Dec 2026 17:16:01 +0000",
+   "status": "candidate"
+  },
+  {
+   "source": "NASA Science",
+   "topic": "Space",
+   "title": "ASTRA Initiative Presentation, 11 Dec 2026",
+   "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/astra-initiative-presentation-11-dec-2026/",
+   "summary": "Cosmic Origins&hellip;Cosmic Origins CommunityASTRA Initiative Presentation,&#8230;AboutCommunityExecutive CommitteeScience GroupsConferencesCosmic PathfindersEarly Career WorkshopsOpportunitiesMissionsStudiesNews & EventsResources ASTRA Presentation to NASA Astrophysics Director Location Virtual Dates 11 December 20262:00pm-5:00pm ET11:00am-2:00pm PT…",
+   "date": "Fri, 04 Dec 2026 17:15:51 +0000",
+   "status": "candidate"
+  },
+  {
+   "source": "NASA Science",
+   "topic": "Space",
+   "title": "HWO SIG Seminar, 16 Dec 2026",
+   "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/hwo-sig-seminar-16-dec-2026/",
+   "summary": "Cosmic Origins&hellip;Cosmic Origins CommunityHWO SIG Seminar, 16&#8230;AboutCommunityExecutive CommitteeScience GroupsConferencesCosmic PathfindersEarly Career WorkshopsOpportunitiesMissionsStudiesNews & EventsResources HWO SIG Seminar Habitable Worlds Observatory Science Interest Group HWO SIG about HWO SIG Seminar Location Virtual Dates 16 December…",
+   "date": "Fri, 04 Dec 2026 17:15:11 +0000",
+   "status": "candidate"
+  },
+  {
+   "source": "NASA Science",
+   "topic": "Space",
+   "title": "Cosmic Origins at AAS 249, Jan 2026",
+   "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/cosmic-origins-at-aas-249-jan-2026/",
+   "summary": "Cosmic Origins&hellip;Cosmic Origins CommunityCosmic Origins at AAS 249,&#8230;AboutCommunityExecutive CommitteeScience GroupsConferencesCosmic PathfindersEarly Career WorkshopsOpportunitiesMissionsStudiesNews & EventsResources Cosmic Origins at AAS 249 The 249th Meeting of the American Astronomical Society Cosmic Origins about Cosmic Origins at AAS 249…",
+   "date": "Fri, 04 Dec 2026 17:14:40 +0000",
+   "status": "candidate"
+  },
+  {
+   "source": "NASA Science",
+   "topic": "Space",
+   "title": "Fornax Initiative at AAS 249, January 2027",
+   "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/fornax-initiative-at-aas-249-january-2027/",
+   "summary": "Cosmic Origins&hellip;Cosmic Origins CommunityFornax Initiative at AAS 249,&#8230;AboutCommunityExecutive CommitteeScience GroupsConferencesCosmic PathfindersEarly Career WorkshopsOpportunitiesMissionsStudiesNews & EventsResources Fornax Initiative at the 249th AAS Meeting Fornax Initiative about Fornax Initiative at the 249th AAS Meeting Location Salt Lake…",
+   "date": "Fri, 04 Dec 2026 17:14:28 +0000",
+   "status": "candidate"
+  },
+  {
+   "source": "ESA",
+   "topic": "New discovery",
+   "title": "Hera’s asteroid shows its crater face",
+   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
+   "summary": "The outsized asteroid crater due to a spacecraft impact is picked out in shadow in this image from the European Space Agency’s Hera mission. The entire side of the smaller asteroid, Dimorphos, facing the larger asteroid Didymos, was turned into a flattened crater by NASA’s DART spacecraft colliding with it in 2022.",
+   "date": "Thu, 03 Dec 2026 15:02:49 +0100",
+   "status": "candidate"
+  },
+  {
+   "source": "ESA",
+   "topic": "New discovery",
+   "title": "Swarm unveils the impacts of different geomagnetic storms",
+   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms",
+   "summary": "Swarm reveals how three different types of geomagnetic storm affect Earth’s upper atmosphere, shedding new light on the complex processes that shape our near-Earth space environment.",
+   "date": "Wed, 02 Dec 2026 15:15:12 +0100",
    "status": "candidate"
   },
   {
    "source": "ESA",
    "topic": "New discovery",
    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-   "url": "https://www.esa.int/news-media/news",
-   "summary": "ESA’s Gaia mission released a major collection of observations from its 11-year mission, including thousands of possible exoplanets and candidate dormant black holes.",
-   "date": "2026-12-02",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+   "summary": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever found lurking around other",
+   "date": "Wed, 02 Dec 2026 10:00:00 +0100",
    "status": "candidate"
   },
   {
    "source": "ESA",
    "topic": "New discovery",
-   "title": "Euclid breaks own quasar record by 40 million years",
-   "url": "https://www.esa.int/news-media/news",
-   "summary": "ESA’s Euclid telescope identified a quasar seen about 630 million years after the Big Bang, raising questions about how early supermassive black holes grew so quickly.",
-   "date": "2026-11-24",
+   "title": "Hera Assemble! 10 ways we made ESA's asteroid mission",
+   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission",
+   "summary": "Space missions are the last word in ‘form follows function’. Why then did the European Space Agency’s Hera spacecraft – extending human presence far beyond the limits of astronaut survivability, to a binary asteroid system millions of kilometres from Earth – end up taking the shape it did?",
+   "date": "Tue, 01 Dec 2026 15:23:26 +0100",
+   "status": "candidate"
+  },
+  {
+   "source": "ESA",
+   "topic": "New discovery",
+   "title": "Ozone hole one of the largest in decades",
+   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-5p/ozone-hole-one-of-the-largest-in-decades",
+   "summary": "In contrast to the 2025 seasonal ozone hole above Antarctica, which was the fifth smallest since 1992, this year’s ozone hole ranks as one of the largest in 48 years.",
+   "date": "Thu, 26 Nov 2026 14:00:00 +0100",
+   "status": "candidate"
+  },
+  {
+   "source": "ESA",
+   "topic": "New discovery",
+   "title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data",
+   "summary": "Join the European Space Agency and Gaia mission representatives on Wednesday 2 December for the unveiling of Gaia Data Release 4, the mission’s first principal data release.",
+   "date": "Thu, 26 Nov 2026 13:39:02 +0100",
    "status": "candidate"
   },
   {
    "source": "ESA",
    "topic": "New discovery",
    "title": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
-   "url": "https://www.esa.int/news-media/news",
-   "summary": "ESA’s Hera mission reported a large crater on Dimorphos, created when NASA’s DART spacecraft struck the asteroid in 2022.",
-   "date": "2026-11-25",
+   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+   "summary": "Arriving at the site of humankind's first planetary defence experiment, the European Space Agency's Hera mission has found a miniature world of surprises.",
+   "date": "Wed, 25 Nov 2026 12:02:51 +0100",
+   "status": "candidate"
+  },
+  {
+   "source": "ESA",
+   "topic": "New discovery",
+   "title": "Euclid breaks own quasar record by 40 million years",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years",
+   "summary": "The European Space Agency’s Euclid space telescope has discovered the most distant quasar to date: a rare 360 million-sun-mass galactic core seen just 630 million years after the Big Bang. The discovery breaks Euclid’s own previous record, announced only a few months ago[1.1], by peering back in time an additional 40 million years.",
+   "date": "Tue, 24 Nov 2026 09:00:00 +0100",
+   "status": "candidate"
+  },
+  {
+   "source": "ESA",
+   "topic": "New discovery",
+   "title": "BepiColombo safely in Mercury orbit despite unexpected challenge",
+   "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
+   "summary": "On 21 November, starting at 18:24 UTC, BepiColombo achieved Mercury orbit insertion (MOI), the second major milestone of its planetary arrival phase.",
+   "date": "Mon, 23 Nov 2026 19:00:00 +0100",
+   "status": "candidate"
+  },
+  {
+   "source": "ESA",
+   "topic": "New discovery",
+   "title": "Hera’s Didymos asteroid in eclipse",
+   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-didymos-asteroid-in-eclipse",
+   "summary": "A solar eclipse in deep space, shown in this early view of the Didymos binary asteroids from the European Space Agency’s Hera mission for planetary defence. The smaller Dimorphos moonlet is seen casting its shadow across part of its Didymos parent body, to blank out the Sun across the shaded stretch of rocky surface.",
+   "date": "Mon, 23 Nov 2026 15:10:46 +0100",
+   "status": "candidate"
+  },
+  {
+   "source": "ESA",
+   "topic": "New discovery",
+   "title": "Watch live: Hera’s first images of post-impact asteroid Dimorphos",
+   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/watch-live-hera-s-first-images-of-post-impact-asteroid-dimorphos",
+   "summary": "A little more than four years ago, humans moved an asteroid, as NASA’s DART spacecraft impacted a body called Dimorphos. Now the European Space Agency’s Hera spacecraft has arrived at that same asteroid to find out what happened next.",
+   "date": "Thu, 19 Nov 2026 11:10:00 +0100",
    "status": "candidate"
   }
  ]
