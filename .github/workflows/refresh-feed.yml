@@ -32,15 +32,6 @@ jobs:
         env:
           SMITHSONIAN_API_KEY: ${{ secrets.SMITHSONIAN_API_KEY }}
         run: node scripts/build-feed.mjs
-      - name: Commit discovery candidates if they changed
-        run: |
-          if git diff --quiet -- discovery-candidates.json; then echo "No discovery candidate changes"; exit 0; fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add discovery-candidates.json
-          git commit -m "Refresh discovery candidates"
-          git pull --rebase origin main
-          git push
       - name: Install ffmpeg
         if: ${{ env.R2_ACCOUNT_ID != '' }}
         env:
@@ -69,11 +60,11 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
       - name: Commit feed.json if it changed
         run: |
-          if git diff --quiet -- feed.json; then echo "No changes"; exit 0; fi
+          if git diff --quiet -- feed.json discovery-candidates.json; then echo "No changes"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add feed.json
-          git commit -m "Refresh feed"
+          git add feed.json discovery-candidates.json
+          git commit -m "Refresh feed and discovery candidates"
           # main may have moved during a long run; only this job writes feed.json, so rebasing onto it is safe
           git pull --rebase origin main
           git push

@@ -384,7 +384,7 @@ async function fromSmithsonian() {
   for (const query of c.queries || []) {
     const q = new URLSearchParams({ q: `${query} AND media_usage:CC0`, rows: String(c.perQuery || 8), api_key: apiKey });
     let r;
-    try { r = await getJSON(`https://www.si.edu/openaccess/api/v1.0/search?${q}`, { delay: 500 }); }
+    try { r = await getJSON(`https://api.si.edu/openaccess/api/v1.0/search?${q}`, { delay: 500 }); }
     catch (e) { console.warn('Smithsonian', query, e.message); continue; }
     for (const row of r.response?.rows || []) {
       const d = row.content?.descriptiveNonRepeating || {};
