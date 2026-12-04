@@ -1,0 +1,60 @@
+{
+ "generated": "2026-12-04T00:00:00.000Z",
+ "method": "Reviewed from agency news pages because direct feed requests from the build environment failed; candidate records are for editorial review only.",
+ "items": [
+  {
+   "source": "NASA Science",
+   "topic": "Space",
+   "title": "NASA Scientists Find Clues to Ancient Ice Beyond Neptune",
+   "url": "https://science.nasa.gov/blogs/science-news/",
+   "summary": "A NASA study of space dust traced to the Kuiper Belt found evidence for an ancient reservoir of ice enriched in heavier oxygen isotopes, offering clues about material movement in the early solar system.",
+   "date": "2026-11-18",
+   "status": "candidate"
+  },
+  {
+   "source": "NASA Science",
+   "topic": "Space",
+   "title": "NASA-Funded Study Finds Signs of Earth’s Oxygen History in Proteins",
+   "url": "https://science.nasa.gov/blogs/science-news/",
+   "summary": "Researchers report that changes in Earth’s atmosphere over billions of years may be recorded in proteins found in organisms alive today.",
+   "date": "2026-12-02",
+   "status": "candidate"
+  },
+  {
+   "source": "NASA Science",
+   "topic": "Space",
+   "title": "Tiny Worlds Discovered by Hubble and Webb",
+   "url": "https://science.nasa.gov/svs/tiny-worlds-discovered-by-hubble-and-webb/",
+   "summary": "Combining Hubble and Webb observations, astronomers found previously unknown trans-Neptunian objects that preserve clues about the early solar system.",
+   "date": "2026-09-08",
+   "status": "candidate"
+  },
+  {
+   "source": "ESA",
+   "topic": "New discovery",
+   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+   "url": "https://www.esa.int/news-media/news",
+   "summary": "ESA’s Gaia mission released a major collection of observations from its 11-year mission, including thousands of possible exoplanets and candidate dormant black holes.",
+   "date": "2026-12-02",
+   "status": "candidate"
+  },
+  {
+   "source": "ESA",
+   "topic": "New discovery",
+   "title": "Euclid breaks own quasar record by 40 million years",
+   "url": "https://www.esa.int/news-media/news",
+   "summary": "ESA’s Euclid telescope identified a quasar seen about 630 million years after the Big Bang, raising questions about how early supermassive black holes grew so quickly.",
+   "date": "2026-11-24",
+   "status": "candidate"
+  },
+  {
+   "source": "ESA",
+   "topic": "New discovery",
+   "title": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
+   "url": "https://www.esa.int/news-media/news",
+   "summary": "ESA’s Hera mission reported a large crater on Dimorphos, created when NASA’s DART spacecraft struck the asteroid in 2022.",
+   "date": "2026-11-25",
+   "status": "candidate"
+  }
+ ]
+}

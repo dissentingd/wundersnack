@@ -21,12 +21,15 @@ The natural world is full of wonder most people never get to see. wundersnack pu
 | [iNaturalist](https://www.inaturalist.org/) | Research-grade, most-favourited observation photos for wonder-rich groups (fungi, slime molds, nudibranchs, radiolarians, tardigrades and more), plus a fact from Wikipedia about the species, or its genus, family, order or phylum | Each photo's own Creative Commons license; facts CC BY-SA |
 | [NASA Image and Video Library](https://images.nasa.gov/) | Nebulae, aurorae, galaxies, Earth from space, and short science videos | Public domain (NASA) |
 | [ESO](https://www.eso.org/public/news/) | Latest press releases: new discoveries about the universe | CC BY 4.0 |
+| [Smithsonian Open Access](https://www.si.edu/openaccess) | Search-selected natural history and science collection images marked CC0; requires `SMITHSONIAN_API_KEY` | CC0 |
 | [Wikimedia Commons](https://commons.wikimedia.org/) | Short nature videos from the community's *Media of the day* picks: time-lapses, slow motion, microscopy, volcanoes and geysers, waves, wind. Copies converted to H.264 for iPhone compatibility | Each file's own license |
 | [Wikimedia Commons Featured Pictures](https://commons.wikimedia.org/wiki/Commons:Featured_pictures) | Community-selected photos of geology (hoodoos, basalt columns, canyons, caves), waves and wind (dunes, wind-carved rock, wave clouds) | Each file's own license |
 | [Wiki Loves Earth](https://wikilovesearth.org/) winners and Commons [Picture of the Year](https://commons.wikimedia.org/wiki/Commons:Picture_of_the_Year) finalists | Prize-winning nature photography (Picture of the Year finalists are filtered to nature subjects) | Each file's own license |
 | Hand-picked (`curated.json`) | YouTube and Vimeo videos, embedded | The creator's own terms |
 | Reviewed trivia (`trivia.json`) | "Did you know?" lines on matching cards (by species or genus, title word or topic), each checked against and linked to its source | Our own wording; sources linked |
 | Fact cards (`facts.json`) | A fascinating fact shown over muted footage (NASA, Wikimedia Commons, [Pixabay](https://pixabay.com/)) or a dimmed photo found through [Pexafy](https://pexafy.com/) (Pexels, Unsplash, Pixabay and other free libraries) | Fact: our wording, source linked. Footage: its own license, credited on the card |
+
+NASA Science and ESA RSS headlines are gathered as editorial leads in `discovery-candidates.json`; they are not published automatically. Weekly refresh commits candidate changes separately from the live feed. Smithsonian API access requires a free key from [api.data.gov](https://api.data.gov/signup); set `SMITHSONIAN_API_KEY` in the local environment or repository Actions secrets to enable its source. USGS Multimedia Gallery sourcing remains a backlog item while we identify a stable, supported way to query its assets and verify item-level rights.
 
 If you made something shown here and want it removed, or spot something that shouldn't be in a calm feed, please [open an issue](https://github.com/dissentingd/wundersnack/issues).
 

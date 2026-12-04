@@ -29,7 +29,18 @@ jobs:
         with:
           node-version: 22
       - name: Build feed.json
+        env:
+          SMITHSONIAN_API_KEY: ${{ secrets.SMITHSONIAN_API_KEY }}
         run: node scripts/build-feed.mjs
+      - name: Commit discovery candidates if they changed
+        run: |
+          if git diff --quiet -- discovery-candidates.json; then echo "No discovery candidate changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add discovery-candidates.json
+          git commit -m "Refresh discovery candidates"
+          git pull --rebase origin main
+          git push
       - name: Install ffmpeg
         if: ${{ env.R2_ACCOUNT_ID != '' }}
         env:

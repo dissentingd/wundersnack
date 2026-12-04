@@ -30,7 +30,7 @@ async function getJSON(url, { delay = 0, tries = 3 } = {}) {
     try { res = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' } }); }
     catch (e) { if (attempt >= tries) throw e; await sleep(5000 * attempt); continue; }
     if (res.ok) return res.json();
-    if (attempt >= tries || !(res.status === 429 || res.status >= 500)) throw new Error(`${res.status} ${url}`);
+    if (attempt >= tries || !(res.status === 429 || res.status >= 500)) throw new Error(`${res.status} ${url.replace(/([?&]api_key=)[^&]+/i, '$1[redacted]')}`);
     const wait = Number(res.headers.get('retry-after')) * 1000 || 10000 * attempt;
     console.warn(`  ${res.status}, retrying in ${Math.round(wait / 1000)}s`);
     await sleep(wait);
@@ -374,6 +374,75 @@ async function fromESO() {
   });
 }
 
+// ---------- Smithsonian Open Access: CC0 collection photography ----------
+async function fromSmithsonian() {
+  const c = cfg.smithsonian;
+  if (!c) return [];
+  const apiKey = process.env[c.apiKeyEnv || 'SMITHSONIAN_API_KEY'];
+  if (!apiKey) { console.warn(`Smithsonian skipped: set ${c.apiKeyEnv || 'SMITHSONIAN_API_KEY'} for the required API key`); return []; }
+  const out = [], seen = new Set();
+  for (const query of c.queries || []) {
+    const q = new URLSearchParams({ q: `${query} AND media_usage:CC0`, rows: String(c.perQuery || 8), api_key: apiKey });
+    let r;
+    try { r = await getJSON(`https://www.si.edu/openaccess/api/v1.0/search?${q}`, { delay: 500 }); }
+    catch (e) { console.warn('Smithsonian', query, e.message); continue; }
+    for (const row of r.response?.rows || []) {
+      const d = row.content?.descriptiveNonRepeating || {};
+      const records = (d.online_media?.media || []).filter(m => m.type === 'Images' && String(m.usage?.access || '').toUpperCase() === 'CC0');
+      const record = records[0];
+      const id = d.record_ID || row.id;
+      if (!record || !id || seen.has(id)) continue;
+      const title = stripHtml(d.title?.content || row.title || '');
+      const caption = stripHtml(row.content?.freetext?.notes?.map(x => x.content).join(' ') || '');
+      if (!title || !isCalm(title, caption) || !isNature(title, caption, query)) continue;
+      const media = record.content || record.resources?.find(x => /screen image/i.test(x.label))?.url;
+      if (!media || !/^https?:\/\//.test(media)) continue;
+      seen.add(id);
+      out.push({
+        id: `smithsonian-${String(id).replace(/[^\w.-]/g, '-')}`,
+        source: 'Smithsonian Open Access',
+        kind: 'image',
+        topic: 'Museum collection',
+        title,
+        subtitle: '',
+        caption: caption ? snippet(caption) : '',
+        media: { src: media, thumb: record.thumbnail || media, ...(record.resources?.find(x => /high-resolution JPEG/i.test(x.label))?.url ? { hi: record.resources.find(x => /high-resolution JPEG/i.test(x.label)).url } : {}) },
+        credit: stripHtml(d.creditLine || d.data_source || 'Smithsonian Institution'),
+        license: 'CC0',
+        sourceUrl: d.record_link || row.url || `https://www.si.edu/object/${encodeURIComponent(id)}`,
+      });
+    }
+  }
+  return out;
+}
+
+// ---------- Discovery feeds: review candidates only; never enter the public feed automatically ----------
+async function fromScienceNews() {
+  const c = cfg.scienceNews;
+  if (!c) return [];
+  const out = [], successfulFeeds = new Set();
+  const tag = (s, t) => (s.match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</${t}>`, 'i')) || [])[1] || '';
+  const attr = (s, t, a) => (s.match(new RegExp(`<${t}\\b[^>]*\\b${a}=["']([^"']+)["'][^>]*\\/?\\s*>`, 'i')) || [])[1] || '';
+  for (const feed of c.feeds || []) {
+    let xml;
+    try { xml = await getText(feed.url); } catch (e) { console.warn('Science feed', feed.name, e.message); continue; }
+    const entries = [...xml.matchAll(/<(item|entry)(?:\s[^>]*)?>([\s\S]*?)<\/\1>/gi)];
+    const before = out.length;
+    for (const [, type, entry] of entries.slice(0, c.maxPerFeed || 12)) {
+      const title = stripHtml(tag(entry, 'title'));
+      const atomLink = [...entry.matchAll(/<link\b[^>]*\/?\s*>/gi)].map(m => m[0]);
+      const link = (atomLink.map(x => ({ href: attr(x, 'link', 'href'), rel: attr(x, 'link', 'rel') }))
+        .find(x => x.href && (!x.rel || x.rel === 'alternate'))?.href) || stripHtml(tag(entry, 'link'));
+      const summary = stripHtml(tag(entry, 'summary') || tag(entry, 'content:encoded') || tag(entry, 'content') || tag(entry, 'description'));
+      const date = stripHtml(tag(entry, 'pubDate') || tag(entry, 'updated') || tag(entry, 'published'));
+      if (!title || !link || !isCalm(title, summary)) continue;
+      out.push({ source: feed.name, topic: feed.topic || 'New discovery', title, url: link, summary: snippet(summary, 360), date, status: 'candidate' });
+    }
+    if (out.length > before) successfulFeeds.add(feed.name);
+  }
+  return { items: out, successfulFeeds };
+}
+
 // ---------- Wikimedia Commons: "Media of the day" videos ----------
 async function fromCommons() {
   const c = cfg.commons, api = 'https://commons.wikimedia.org/w/api.php';
@@ -505,7 +574,7 @@ const curated = JSON.parse(await readFile(path.join(root, 'curated.json'), 'utf8
 let previous = { items: [] };
 try { previous = JSON.parse(await readFile(path.join(root, 'feed.json'), 'utf8')); } catch {}
 
-const runners = { inaturalist: fromINaturalist, nasa: fromNASA, nasaVideo: fromNASAVideo, eso: fromESO, commons: fromCommons, commonsPictures: fromCommonsPictures };
+const runners = { inaturalist: fromINaturalist, nasa: fromNASA, nasaVideo: fromNASAVideo, eso: fromESO, smithsonian: fromSmithsonian, commons: fromCommons, commonsPictures: fromCommonsPictures };
 const bySource = {};
 for (const [name, fn] of Object.entries(runners)) {
   if (!want(name)) continue;
@@ -513,9 +582,19 @@ for (const [name, fn] of Object.entries(runners)) {
   console.log(`${name}: ${items.length}`);
   bySource[name] = items;
 }
+// Keep news links available for research/review without treating an article's media as automatically reusable.
+if (want('scienceNews')) {
+  const fetched = await fromScienceNews();
+  let previousCandidates = { items: [] };
+  try { previousCandidates = JSON.parse(await readFile(path.join(root, 'discovery-candidates.json'), 'utf8')); } catch {}
+  const retained = (previousCandidates.items || []).filter(i => !fetched.successfulFeeds.has(i.source));
+  const candidates = [...retained, ...fetched.items];
+  await writeFile(path.join(root, 'discovery-candidates.json'), JSON.stringify({ generated: new Date().toISOString(), items: candidates }, null, 1) + '\n');
+  console.log(`scienceNews: ${fetched.items.length} refreshed, ${retained.length} retained after feed failures; ${candidates.length} candidates total`);
+}
 // Sources not rebuilt this run (or that came back empty) keep their previous items.
 // Items are matched to their runner by id prefix (NASA stills and videos share a source name).
-const prefixOf = { inaturalist: 'inat-', nasa: 'nasa-', nasaVideo: 'nasavid-', eso: 'eso-', commons: 'commons-', commonsPictures: 'commonsimg-' };
+const prefixOf = { inaturalist: 'inat-', nasa: 'nasa-', nasaVideo: 'nasavid-', eso: 'eso-', smithsonian: 'smithsonian-', commons: 'commons-', commonsPictures: 'commonsimg-' };
 for (const name of Object.keys(runners)) {
   if (!bySource[name]?.length) {
     bySource[name] = previous.items.filter(i => i.id.startsWith(prefixOf[name]) && !i.curated);

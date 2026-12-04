@@ -293,6 +293,25 @@
     "feed": "https://www.eso.org/public/news/feed/",
     "max": 20
   },
+  "usgs": {
+    "_doc": "Backlog: identify a stable, supported machine-readable route into the USGS Multimedia Gallery (API, RSS, ScienceBase query, or permitted HTML search) before automating selection. Gallery items are public domain unless noted.",
+    "gallery": "https://www.usgs.gov/products/multimedia-gallery",
+    "queries": ["earth as art", "geology", "volcano", "geyser", "cave", "glacier", "mineral", "waterfall"]
+  },
+  "smithsonian": {
+    "_doc": "Smithsonian Open Access CC0 collection imagery. The API key is required; only individual media entries explicitly marked CC0 with image URLs are eligible.",
+    "queries": ["mushroom", "orchid", "butterfly", "moth", "coral", "jellyfish", "fossil", "mineral", "meteorite", "microscope"],
+    "perQuery": 8,
+    "apiKeyEnv": "SMITHSONIAN_API_KEY"
+  },
+  "scienceNews": {
+    "_doc": "Discovery feeds collected as candidates for editorial research, not published automatically.",
+    "feeds": [
+      { "name": "NASA Science", "url": "https://science.nasa.gov/feed/", "topic": "Space" },
+      { "name": "ESA", "url": "https://www.esa.int/rssfeed/TopNews", "topic": "New discovery" }
+    ],
+    "maxPerFeed": 12
+  },
   "commons": {
     "_doc": "Videos from Wikimedia Commons' 'Media of the day' (already community-selected), matched by keyword.",
     "category": "Media_of_the_day",
