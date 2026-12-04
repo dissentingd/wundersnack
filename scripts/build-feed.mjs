@@ -394,7 +394,8 @@ async function fromSmithsonian() {
       if (!record || !id || seen.has(id)) continue;
       const title = stripHtml(d.title?.content || row.title || '');
       const caption = stripHtml(row.content?.freetext?.notes?.map(x => x.content).join(' ') || '');
-      if (!title || !isCalm(title, caption) || !isNature(title, caption, query)) continue;
+      const structured = row.content?.indexedStructured || {};
+      if (!title || !isCalm(title, caption) || !isNature(title, caption, ...(structured.topic || []), ...(structured.name || []))) continue;
       const media = record.content || record.resources?.find(x => /screen image/i.test(x.label))?.url;
       if (!media || !/^https?:\/\//.test(media)) continue;
       seen.add(id);
@@ -409,7 +410,7 @@ async function fromSmithsonian() {
         media: { src: media, thumb: record.thumbnail || media, ...(record.resources?.find(x => /high-resolution JPEG/i.test(x.label))?.url ? { hi: record.resources.find(x => /high-resolution JPEG/i.test(x.label)).url } : {}) },
         credit: stripHtml(d.creditLine || d.data_source || 'Smithsonian Institution'),
         license: 'CC0',
-        sourceUrl: d.record_link || row.url || `https://www.si.edu/object/${encodeURIComponent(id)}`,
+        sourceUrl: d.record_link || (String(row.url || '').startsWith('http') ? row.url : `https://www.si.edu/object/${encodeURIComponent(id)}`),
       });
     }
   }
