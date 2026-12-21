@@ -1,49 +1,112 @@
 {
- "generated": "2026-12-15T01:48:00.518Z",
+ "generated": "2026-12-21T15:25:04.906Z",
  "items": [
   {
    "source": "NASA Science",
    "topic": "Space",
-   "title": "NASA Invites Media to Boeing’s Starliner Launch",
-   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-   "summary": "Boeing’s Starliner spacecraft atop the United Launch Alliance Atlas V rocket is seen on the launch pad of Space Launch Complex-41 at Cape Canaveral Space Force Station in Florida on Thursday, May 30, 2024, ahead of NASA’s Boeing Crew Flight Test.",
-   "date": "Mon, 14 Dec 2026 21:57:22 +0000",
+   "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+   "summary": "5 Min Read NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior A team of astronomers has confirmed that the interior of the egg-shaped dwarf planet Haumea is differentiated based on data from NASA&rsquo;s Hubble Space Telescope. This artist&rsquo;s concept shows a model of the interior of Haumea composed of a thick icy mantle and a rocky core.",
+   "date": "Mon, 21 Dec 2026 15:00:28 +0000",
    "status": "candidate"
   },
   {
    "source": "NASA Science",
    "topic": "Space",
-   "title": "ISHM Technology Insertion Projects Group",
-   "url": "https://www.nasa.gov/ames/intelligent-systems/ishm-technology-insertion-projects/",
-   "summary": "Intelligent Systems DivisionIntelligent Systems DivisionAmes Exploration Technology DirectorateAmes Exploration TechnologyEntry Systems and TechnologyHuman Systems IntegrationIntelligent SystemsNASA Advanced SupercomputingAmes Research CenterAerospace Computing InnovationsOverviewAdvanced Control &#038; Evolvable SystemsApplied PhysicsComputational…",
-   "date": "Mon, 14 Dec 2026 20:42:59 +0000",
+   "title": "NASA Launches First Balloon of 2026-2027 Antarctic Season",
+   "url": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/",
+   "summary": "The EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon mission, seen near center, was suspended outside its hangar as engineers from NASA’s Columbia Scientific Balloon Facility completed communications testing on Tuesday, Dec. 1, 2026, at the agency’s Long Duration Balloon Facility in Antarctica.",
+   "date": "Mon, 21 Dec 2026 14:06:48 +0000",
    "status": "candidate"
   },
   {
    "source": "NASA Science",
    "topic": "Space",
-   "title": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1",
-   "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1/",
-   "summary": "United Launch Alliance teams begin stacking operations for the Atlas V rocket that will launch NASA’s Boeing Starliner-1 mission on Saturday, Dec.",
-   "date": "Mon, 14 Dec 2026 20:16:19 +0000",
+   "title": "Crew Redocks Dragon Spacecraft to Different Station Port",
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/",
+   "summary": "Dec. 21, 2026: International Space Station Configuration. Six spaceships are parked at the space station including Northrop Grumman’s Cygnus XL, SpaceX Crew-13 Dragon, the Soyuz MS-29 crew spacecraft, and the Progress 95, 96, and 97 resupply ships.NASA At 7:08 a.m.",
+   "date": "Mon, 21 Dec 2026 12:11:53 +0000",
    "status": "candidate"
   },
   {
    "source": "NASA Science",
    "topic": "Space",
-   "title": "Prognostics Center of Excellence",
-   "url": "https://www.nasa.gov/ames/intelligent-systems/pcoe/",
-   "summary": "Intelligent Systems DivisionIntelligent Systems DivisionAmes Exploration Technology DirectorateAmes Exploration TechnologyEntry Systems and TechnologyHuman Systems IntegrationIntelligent SystemsNASA Advanced SupercomputingAmes Research CenterAerospace Computing InnovationsOverviewAdvanced Control &#038; Evolvable SystemsApplied PhysicsComputational…",
-   "date": "Mon, 14 Dec 2026 19:30:52 +0000",
+   "title": "Dragon Spacecraft Undocks from Station to Switch Ports",
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/dragon-spacecraft-undocks-from-station-to-switch-ports/",
+   "summary": "The SpaceX Dragon spacecraft’s navigation lights and engine plume illuminate the darkness of space as it backs away from the International Space Station during a port relocation maneuver on May 2, 2024.NASA The SpaceX Dragon spacecraft carrying NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and…",
+   "date": "Mon, 21 Dec 2026 11:23:01 +0000",
+   "status": "candidate"
+  },
+  {
+   "source": "NASA Science",
+   "topic": "Space",
+   "title": "Crew Boards Dragon for Station Port Relocation",
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-boards-dragon-for-station-port-relocation/",
+   "summary": "The SpaceX Crew-13 members are pictured in their pressure suits seated inside a mockup Dragon spacecraft during a preflight training session in Hawthorne, California, on April 30, 2026. From left are, Roscosmos cosmonaut Sergey Teteryatnikov, NASA astronauts Luke Delaney and Jessica Watkins, and CSA (Canadian Space Agency) astronaut Joshua Kutryk.",
+   "date": "Mon, 21 Dec 2026 11:03:11 +0000",
+   "status": "candidate"
+  },
+  {
+   "source": "NASA Science",
+   "topic": "Space",
+   "title": "APOD: 2026 December 21 &#8211; NGC 1365: The Great Barred Spiral Galaxy",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+   "summary": "APODScienceAPODAPOD: 2026 December 21 – NGC&#8230;Today&#8217;s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+   "date": "Mon, 21 Dec 2026 05:05:00 +0000",
+   "status": "candidate"
+  },
+  {
+   "source": "NASA Science",
+   "topic": "Space",
+   "title": "APOD: 2026 December 20 &#8211; Solstice: A Year of California Sunsets",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+   "summary": "APODScienceAPODAPOD: 2026 December 20 –&#8230;Today&#8217;s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+   "date": "Sun, 20 Dec 2026 05:05:00 +0000",
+   "status": "candidate"
+  },
+  {
+   "source": "NASA Science",
+   "topic": "Space",
+   "title": "Cosmic Origins at AAS 249, Jan 2026",
+   "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/cosmic-origins-at-aas-249-jan-2026/",
+   "summary": "Cosmic Origins&hellip;Cosmic Origins CommunityCosmic Origins at AAS 249,&#8230;AboutCommunityExecutive CommitteeScience GroupsConferencesCosmic PathfindersEarly Career WorkshopsOpportunitiesMissionsStudiesNews & EventsResources Cosmic Origins at AAS 249 The 249th Meeting of the American Astronomical Society Cosmic Origins about Cosmic Origins at AAS 249…",
+   "date": "Sat, 19 Dec 2026 22:09:20 +0000",
+   "status": "candidate"
+  },
+  {
+   "source": "NASA Science",
+   "topic": "Space",
+   "title": "Fornax Initiative at AAS 249, January 2027",
+   "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/fornax-initiative-at-aas-249-january-2027/",
+   "summary": "Cosmic Origins&hellip;Cosmic Origins CommunityFornax Initiative at AAS 249,&#8230;AboutCommunityExecutive CommitteeScience GroupsConferencesCosmic PathfindersEarly Career WorkshopsOpportunitiesMissionsStudiesNews & EventsResources Fornax Initiative at the 249th AAS Meeting Fornax Initiative about Fornax Initiative at the 249th AAS Meeting Location Salt Lake…",
+   "date": "Sat, 19 Dec 2026 22:09:06 +0000",
+   "status": "candidate"
+  },
+  {
+   "source": "NASA Science",
+   "topic": "Space",
+   "title": "AAS Meeting 249, Jan 2027",
+   "url": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/community/aas-meeting-249-jan-2027/",
+   "summary": "Physics of the Cosmos&hellip;Physics of the Cosmos CommunityAAS Meeting 249,&#8230;AboutCommunityProgram Analysis Group (PhysPAG)Science GroupsMeetingsCosmic PathfindersScience GapsEarly Career WorkshopsOpportunitiesMissionsStudiesNews & EventsResources The 249th Meeting of the American Astronomical Society Physics of the Cosmos at AAS 249 Physics of the…",
+   "date": "Sat, 19 Dec 2026 22:08:33 +0000",
    "status": "candidate"
   },
   {
    "source": "ESA",
    "topic": "New discovery",
-   "title": "Dimorphos asteroid casts shade on its Didymos parent",
-   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent",
-   "summary": "Its wide spacecraft-impacted crater clearly visible, the Dimorphos moonlet casts shade onto its Didymos parent asteroid as it orbits around it in this animated sequence of images from the European Space Agency’s Hera mission for planetary defence.",
-   "date": "Mon, 14 Dec 2026 15:13:53 +0100",
+   "title": "New brain for Galileo",
+   "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
+   "summary": "Sixteen Galileo Second Generation satellites will join the current fleet in the coming years. They will deliver unprecedented positioning, navigation and timing capabilities thanks to an array of new features, including a new signal generator, the ‘brain' of the spacecraft.",
+   "date": "Mon, 21 Dec 2026 16:12:00 +0100",
+   "status": "candidate"
+  },
+  {
+   "source": "ESA",
+   "topic": "New discovery",
+   "title": "Hera asteroid mission versus boulders: what next?",
+   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next",
+   "summary": "As the European Space Agency’s Hera mission for planetary defence drew near to its target binary asteroid system this autumn, its instruments were detecting more than just a pair of asteroids. Numerous bright points became visible: small boulders swarming like bees around these two main bodies.",
+   "date": "Mon, 21 Dec 2026 14:58:23 +0100",
    "status": "candidate"
   },
   {
@@ -51,8 +114,44 @@
    "topic": "New discovery",
    "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
    "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-   "summary": "Watch the MetOp-SG-B1 launch live on 18 December, with coverage beginning at 01:10 CET.",
-   "date": "Mon, 14 Dec 2026 10:45:00 +0100",
+   "summary": "Due to unfavourable weather conditions, today's launch is rescheduled. The launch is now planned on Tuesday 22 December at 01:36 CET (21 December at 21:36 local time).",
+   "date": "Sun, 20 Dec 2026 00:15:00 +0100",
+   "status": "candidate"
+  },
+  {
+   "source": "ESA",
+   "topic": "New discovery",
+   "title": "Evidence stacks up: Webb details some of first stars to form",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+   "summary": "Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars.",
+   "date": "Fri, 18 Dec 2026 14:00:00 +0100",
+   "status": "candidate"
+  },
+  {
+   "source": "ESA",
+   "topic": "New discovery",
+   "title": "Key outcomes of the 353rd ESA Council meeting",
+   "url": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting",
+   "summary": "ESA Member States reviewed the successful outcome of the Intermediate Ministerial Meeting (IMM26) on space exploration, adopted the agency’s €7.9 billion budgets for 2027 and advanced international cooperation through a series of agreements.",
+   "date": "Thu, 17 Dec 2026 14:15:00 +0100",
+   "status": "candidate"
+  },
+  {
+   "source": "ESA",
+   "topic": "New discovery",
+   "title": "Hera closes in on worldlet in motion",
+   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
+   "summary": "The European Space Agency’s Hera mission for planetary defence has moved closer to its target asteroids, providing the most detailed view yet of Didymos and Dimorphos.",
+   "date": "Thu, 17 Dec 2026 11:47:07 +0100",
+   "status": "candidate"
+  },
+  {
+   "source": "ESA",
+   "topic": "New discovery",
+   "title": "ESA Member States make historic decision for Europe’s future in space exploration",
+   "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+   "summary": "Meeting in Rome on 15 December, ESA Member States have taken important steps towards developing a European capability to transport astronauts into space, strengthening Europe’s presence on the Moon and preparing a sustained robotic exploration of Mars.",
+   "date": "Tue, 15 Dec 2026 17:00:00 +0100",
    "status": "candidate"
   },
   {
@@ -98,51 +197,6 @@
    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
    "summary": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter will separate from one another.",
    "date": "Fri, 04 Dec 2026 09:05:56 +0100",
-   "status": "candidate"
-  },
-  {
-   "source": "ESA",
-   "topic": "New discovery",
-   "title": "Hera’s asteroid shows its crater face",
-   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
-   "summary": "The outsized asteroid crater due to a spacecraft impact is picked out in shadow in this image from the European Space Agency’s Hera mission. The entire side of the smaller asteroid, Dimorphos, facing the larger asteroid Didymos, was turned into a flattened crater by NASA’s DART spacecraft colliding with it in 2022.",
-   "date": "Thu, 03 Dec 2026 15:02:49 +0100",
-   "status": "candidate"
-  },
-  {
-   "source": "ESA",
-   "topic": "New discovery",
-   "title": "Swarm unveils the impacts of different geomagnetic storms",
-   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms",
-   "summary": "Swarm reveals how three different types of geomagnetic storm affect Earth’s upper atmosphere, shedding new light on the complex processes that shape our near-Earth space environment.",
-   "date": "Wed, 02 Dec 2026 15:15:12 +0100",
-   "status": "candidate"
-  },
-  {
-   "source": "ESA",
-   "topic": "New discovery",
-   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-   "summary": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever found lurking around other",
-   "date": "Wed, 02 Dec 2026 10:00:00 +0100",
-   "status": "candidate"
-  },
-  {
-   "source": "ESA",
-   "topic": "New discovery",
-   "title": "Hera Assemble! 10 ways we made ESA's asteroid mission",
-   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission",
-   "summary": "Space missions are the last word in ‘form follows function’. Why then did the European Space Agency’s Hera spacecraft – extending human presence far beyond the limits of astronaut survivability, to a binary asteroid system millions of kilometres from Earth – end up taking the shape it did?",
-   "date": "Tue, 01 Dec 2026 15:23:26 +0100",
-   "status": "candidate"
-  },
-  {
-   "source": "ESA",
-   "topic": "New discovery",
-   "title": "Ozone hole one of the largest in decades",
-   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-5p/ozone-hole-one-of-the-largest-in-decades",
-   "summary": "In contrast to the 2025 seasonal ozone hole above Antarctica, which was the fifth smallest since 1992, this year’s ozone hole ranks as one of the largest in 48 years.",
-   "date": "Thu, 26 Nov 2026 14:00:00 +0100",
    "status": "candidate"
   }
  ]
